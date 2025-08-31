@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styel.css">  
+</head>
+<body class="bg-warning-subtle">
+    <div class="container py-5 vv">
+
+    <h1 class="text-center fw-bold hli position-relative fit  " >Bookmarker</h1>
+  <hr class="dashed  mt-5">
+<div class="d-flex align-items-center justify-content-center gap-2 ww">
+  <i class="fa-solid fa-bookmark fs-4 pt-2 text-warning"></i>  
+    <h3 class="text-center fw-bold pt-3 ">Bookmark your favorite sites</h3>
+     <i class="fa-solid fa-bookmark fs-4 pt-2 text-warning"></i>  
+</div>
+<div class="mt-5">
+  <div class="d-flex align-items-center gap-2">
+    <i class="fa-solid fa-bookmark fs-5  text-warning"></i> 
+<h5> Site Name</h5>
+  </div>
+<input oninput="validata(this)" class="form-control " type="text" id="name" placeholder="Bookmarker Name">
+</div>
+
+<div class="mt-4">
+ <div class="d-flex align-items-center  gap-2">
+    <i class="fa-solid fa-bookmark fs-5  text-warning"></i> 
+<h5> Site Name</h5>
+  </div>
+<input oninput="validata(this)" class="form-control " type="text" id="URL" placeholder="Website URL">
+</div>
+
+<button onclick="addP()"  type="button" class="btn btn-danger m-auto d-block mt-4 px-5">Submet</button>
+
+  <hr class="dashed  mt-4">
+
+
+  
+<div id="msg">
+
+
+
+</div>
+
+  <div class="container bg-white pt-1">
+    <div class="row text-center">
+      <div class="col-3">
+        <h5>index</h5>
+      </div>
+
+           <div class="col-3">
+        <h5>Website Name</h5>
+      </div>
+           <div class="col-3">
+        <h5>Visit</h5>
+      </div>
+
+          <div class="col-3">
+        <h5>Delete</h5>
+      </div>   
+
+    </div>
+
+  </div>
+
+<div id="data"> 
+
+</div>
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="css/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

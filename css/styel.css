@@ -1,0 +1,42 @@
+ .dashed {
+    border-top: 3px dotted black ; 
+
+  }
+
+  .hli::before{
+      content: "";
+  position: absolute;
+  left:0 ;
+  top: 50%;
+  height:40%;
+  width: 100%;
+  background-color: rgb(177, 176, 75);
+  z-index: -1;
+  transition:  0.5s;
+  }
+
+    .hli:hover:before{
+      height: 100%;
+      top: 0;
+    }
+    .fit{
+      width: fit-content;
+      margin: auto;
+    }
+    
+    .vv h1{
+        font-family: 'Pacifico', cursive;
+    }
+.ww{
+ font-family: "Righteous", cursive;
+    background-image: linear-gradient(to right, #006400, #09d36e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+#msg span {
+  width: 20px;
+  height: 20px;
+  display: inline-block; 
+}
